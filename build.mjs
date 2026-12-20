@@ -1,22 +1,21 @@
-// Zero-dependency static build: renders src/pages into public/.
+// Zero-dependency static build: renders src/pages into public/ using the infinitumcorporation.ai layouts.
 import { mkdirSync, writeFileSync, cpSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
-import { layout, SITE } from './src/layout.mjs';
+import { onePage, productPage, SITE } from './src/layout.mjs';
 import { home } from './src/pages/home.mjs';
-import { architect } from './src/pages/architect.mjs';
-import { modelsIndex, modelPages } from './src/pages/models.mjs';
-import { research, company, notFound } from './src/pages/more.mjs';
+import { architect, notFound } from './src/pages/architect.mjs';
+import { modelPages } from './src/pages/models.mjs';
 
 const out = 'public';
 rmSync(out, { recursive: true, force: true });
 cpSync('src/assets', join(out, 'assets'), { recursive: true });
 
-const pages = [home, architect, modelsIndex, ...modelPages, research, company, notFound];
+const pages = [home, architect, ...modelPages, notFound];
 for (const p of pages) {
   const file = p.file || (p.path === '/' ? 'index.html' : `${p.path.slice(1)}.html`);
   const dest = join(out, file);
   mkdirSync(dirname(dest), { recursive: true });
-  writeFileSync(dest, layout(p));
+  writeFileSync(dest, p.layout === 'one' ? onePage(p) : productPage(p));
 }
 
 const urls = pages.filter((p) => !p.file).map((p) => `  <url><loc>${SITE}${p.path === '/' ? '' : p.path}</loc></url>`);

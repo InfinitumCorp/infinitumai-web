@@ -1,72 +1,28 @@
-import { ARCHITECT_URL, CUMULUS_SIGNIN } from '../layout.mjs';
+import { ARCHITECT_URL, CONTACT } from '../layout.mjs';
 
-const steps = [
-  ['Plan', 'Keter', 'Reads the goal and the repository, then writes a step-by-step plan you can edit before anything changes.'],
-  ['Build', 'Tiferet', 'Writes and edits code, runs commands in the terminal, and searches docs in the built-in VEIL browser.'],
-  ['Run', 'Yesod', 'Routes tests, linters and builds, and handles the fast, high-volume calls that keep the loop moving.'],
-  ['Review', 'Keter', 'Red-teams the finished change, fixes what it finds, and hands you a clean diff with a written summary.']
-];
+const ext = (label) => `${label} <span aria-hidden="true">↗︎</span><span class="visually-hidden"> (opens in a new tab)</span>`;
 
 export const architect = {
   path: '/architect',
-  title: 'ARCHITECT',
-  description: 'ARCHITECT is the Infinitum AI agent harness: plan, build, run and review real engineering work with Keter, Tiferet and Yesod.',
+  layout: 'product',
+  title: ':\\ARCHITECT\\',
+  description: ':\\ARCHITECT\\ is Infinitum\'s AI execution workspace, powered by the Keter, Tiferet and Yesod models.',
   body: `
-<section class="hero">
-  <div class="wrap">
-    <span class="eyebrow reveal">:\\ARCHITECT\\ &middot; rchtch.app</span>
-    <h1 class="reveal">The harness where<br>AI does the work.</h1>
-    <p class="lede reveal">ARCHITECT is our main product. It turns our models from a chat window into a working engineer: one that can read your code, run your tools, test its changes and show you every step before you ship.</p>
-    <div class="actions reveal">
-      <a class="btn btn-dark arrow" href="${ARCHITECT_URL}">Open ARCHITECT </a>
-      <a class="btn btn-ghost" href="${CUMULUS_SIGNIN}">Create a Cumulus ID</a>
-    </div>
-  </div>
-</section>
+<section class="page-heading section"><div class="section-label"><span class="eyebrow">PRODUCT / AI execution</span><span class="eyebrow">INFINITUM AI</span></div><h1>:\\ARCHITECT\\</h1><p>:\\ARCHITECT\\ is Infinitum's AI execution workspace. Describe an outcome; :\\ARCHITECT\\ plans it, builds it, runs it across your apps and proves it is done.</p><p class="product-site-link"><a class="text-link" href="${ARCHITECT_URL}" target="_blank" rel="noopener">${ext('rchtch.app')}</a></p></section>
+<section class="section editorial"><span class="eyebrow">OVERVIEW</span><div><span class="catalog-status">AI execution workspace</span><p>Intent in. Outcome out. Bring your goal, code, files and connected tools into one conversation, and :\\ARCHITECT\\ moves from idea to reviewed change to verified result.</p><p>Every step is carried by an Infinitum model. Keter composes and verifies, Yesod connects the instruments, and Tiferet performs the work. Three models built for one workspace, so the plan, the action and the proof come from a single family that was designed to work together.</p></div></section>
+<section class="section aether-section"><span class="eyebrow">01 / HOW IT WORKS</span><h2>How it works.</h2><ol class="aether-arch"><li><p class="eyebrow">01 / COMPOSE · KETER</p><h3>Write the Score</h3><p>An executable plan with steps, permissions, checkpoints and a definition of success</p></li><li><p class="eyebrow">02 / CONNECT · YESOD</p><h3>Choose the Instruments</h3><p>Apps, APIs and Infinitum products, through direct integrations or visual control</p></li><li><p class="eyebrow">03 / PERFORM · TIFERET</p><h3>Run the Performance</h3><p>Every action recorded, with outputs and evidence</p></li><li><p class="eyebrow">04 / VERIFY · KETER</p><h3>Prove it worked</h3><p>Done means the result is confirmed, not that the last button was clicked</p></li></ol></section>
+<section class="section aether-section"><span class="eyebrow">02 / THE MODELS</span><h2>Intelligence built in.</h2><ul class="aether-hardware"><li><h3><a class="text-link" href="/models/keter">Keter</a></h3><p>Frontier reasoning. Writes the Score and proves the result before anything is called done.</p></li><li><h3><a class="text-link" href="/models/tiferet">Tiferet</a></h3><p>The balanced workhorse. Writes the code, operates the apps and records the evidence.</p></li><li><h3><a class="text-link" href="/models/yesod">Yesod</a></h3><p>Fast and compact. Chooses the instruments, routes each step and runs on your own hardware.</p></li></ul></section>
+<section class="section aether-section"><span class="eyebrow">03 / WHAT MAKES IT SMARTER</span><h2>Built for real work.</h2><ul class="aether-hardware"><li><h3>Three levels of autonomy</h3><p><strong>Rehearsal</strong> shows the plan and prepares drafts. <strong>Accompaniment</strong> runs routine steps and pauses at decisions. <strong>Autopilot</strong> runs recurring work within standing permissions.</p></li><li><h3>The web app</h3><p>One screen with the goal, code and file changes, test results, the live application, the decisions waiting for you and the evidence behind every result.</p></li><li><h3>Code and beyond</h3><p>Explain a project, draft a feature, fix a bug or prepare tests, then carry the work into documentation, approvals and release across your business tools.</p></li><li><h3>Encore, Recover, Handoff</h3><p>Rerun a successful Score with new inputs, resume after a failed step without repeating work, or package the state so a person can take over.</p></li><li><h3>Triggered by the ecosystem</h3><p>Signals from Spectre<sup class="tm">™</sup>, [HRVST]<sup class="tm">™</sup>, Cumulus://Cloud<sup class="tm">™</sup> and METATRON¹⁰⁰<sup class="tm">™</sup> can start a Score automatically, so insight becomes action without a hand-off.</p></li><li><h3>Safe by design</h3><p>Permissions belong to the workflow and account. Instructions hidden in webpages or documents can never expand them.</p></li></ul></section>
+<section class="section"><h2>Different needs. Connected capabilities.</h2><p>Applications for civilian and business use.</p><div class="product-use-cases"><div><h4>Civilian</h4><p>Build what you imagine: explore a personal app, learn your way through code, and complete everyday digital tasks with an AI collaborator.</p></div><div><h4>Business</h4><p>Move from idea to internal tool: draft code, review changes, prepare checks and documentation, then coordinate approved work across business applications.</p></div></div></section>
+<section class="section editorial"><span class="eyebrow">04 / GET STARTED</span><div><h2>Put :\\ARCHITECT\\ to work.</h2><p>Sign in with your Cumulus ID at rchtch.app, or talk to our team about :\\ARCHITECT\\ for your organization.</p><a class="text-link" href="mailto:${CONTACT}?subject=%3A%5CARCHITECT%5C%20inquiry">Discuss :\\ARCHITECT\\ ↗︎</a></div></section>`
+};
 
-<section class="section paper">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="eyebrow reveal">How it works</span><h2 class="reveal" style="margin-top:14px">Four moves.<br>Three models.</h2></div>
-      <p class="lede reveal">Each step goes to the model best suited for it. You can change any assignment, pause at any step, and roll back any change.</p>
-    </div>
-    <div class="grid g4">
-      ${steps.map(([s, m, d], i) => `<div class="card reveal"><span class="tag">0${i + 1} &middot; ${m}</span><h3>${s}</h3><p class="muted">${d}</p></div>`).join('')}
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="eyebrow reveal">Inside the harness</span><h2 class="reveal" style="margin-top:14px">Everything a builder needs.</h2></div>
-      <p class="lede reveal">ARCHITECT keeps the Infinitum look: clean, quiet and fast. The power is underneath.</p>
-    </div>
-    <div class="grid g3">
-      <div class="card reveal"><h3>Agentic coding</h3><p class="muted">Multi-file edits, refactors and new features across your whole repository, with a diff for every change.</p></div>
-      <div class="card reveal"><h3>A real terminal</h3><p class="muted">The agent runs builds, tests and scripts in a sandbox. Commands that touch anything important wait for your approval.</p></div>
-      <div class="card reveal"><h3>VEIL browser built in</h3><p class="muted">Research docs, read issues and check a live page without leaving the session, with answers cited back to the source.</p></div>
-      <div class="card reveal"><h3>SCALVS inside</h3><p class="muted">Bring SCALVS assistants into the same workspace, so planning, chat and code share one context.</p></div>
-      <div class="card reveal"><h3>Sub-agents</h3><p class="muted">Keter can split a large job across parallel workers and merge the results, each step on the record.</p></div>
-      <div class="card reveal"><h3>One sign-in</h3><p class="muted">Sign in with Cumulus ID, the same identity you use across every Infinitum product.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section dark">
-  <div class="wrap">
-    <p class="quote reveal" style="color:#f3f2ee">Most AI tools stop at the suggestion. ARCHITECT carries the work to the finish line, then stops and asks you to look before it crosses.<cite style="color:#8a8780">Design principle no. 1</cite></p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap" style="text-align:center">
-    <h2 class="reveal">Put the tree to work.</h2>
-    <p class="lede reveal" style="margin:20px auto 36px">ARCHITECT runs on Keter, Tiferet and Yesod. Choose a model per task, or let ARCHITECT choose for you.</p>
-    <div class="reveal" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-      <a class="btn btn-dark arrow" href="${ARCHITECT_URL}">Open ARCHITECT </a>
-      <a class="btn btn-ghost" href="/models">Meet the models</a>
-    </div>
-  </div>
-</section>`
+export const notFound = {
+  path: '/404',
+  file: '404.html',
+  layout: 'product',
+  title: 'Page not found',
+  description: 'This page could not be found.',
+  body: `
+<section class="page-heading section"><div class="section-label"><span class="eyebrow">404</span><span class="eyebrow">INFINITUM AI</span></div><h1>Off the Score.</h1><p>This page does not exist. The models do.</p><p class="product-site-link"><a class="text-link" href="/">Back to Infinitum AI</a></p></section>`
 };

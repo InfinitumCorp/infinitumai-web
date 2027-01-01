@@ -1,6 +1,6 @@
 # infinitumai.com
 
-Marketing site for Infinitum AI: ARCHITECT and the Keter, Tiferet and Yesod models.
+Marketing site for Infinitum AI: CONDUCTOR and the Keter, Tiferet and Yesod models.
 
 - Zero-dependency static build: `node build.mjs` renders `src/` into `public/`.
 - Deployed on Vercel (`vercel.json`).
